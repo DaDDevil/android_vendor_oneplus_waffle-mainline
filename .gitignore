@@ -1,0 +1,3 @@
+# Large binary firmware blobs are extracted locally on-device and rsynced to
+# the build server rather than tracked in Git history.
+proprietary/
