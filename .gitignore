@@ -1,3 +1,5 @@
-# Large binary firmware blobs are extracted locally on-device and rsynced to
-# the build server rather than tracked in Git history.
-proprietary/
+# Ignore editor backup/temporary files
+*~
+*.bak
+*.swp
+.DS_Store
